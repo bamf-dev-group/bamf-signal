@@ -1,12 +1,12 @@
 # HighLevel digest, 2026-12-01
 
-Fetched: 2026-12-01T00:19:26Z
+Fetched: 2026-12-01T07:54:00Z
 
-Covers entries dated 2026-11-27 through 2026-11-30. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-11-27 through 2026-12-01. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
-0 HIGH, 0 MEDIUM, 0 LOW, 25 UNTIERED.
+0 HIGH, 0 MEDIUM, 0 LOW, 27 UNTIERED.
 
 ---
 
@@ -23,6 +23,18 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Secure Conversation Attachments: Now Live Across More Channels
+In our earlier update, we announced that secure conversation attachments would start with email and extend to other conversation channels in later phases. As of November 30, 2026, that extension is live: outbound attachments on the channels below now use the same secure...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/secure-conversation-attachments-now-live-across-more-channels-1
+2026-12-01.
+
+### Agency Dashboard - Consistent Filters on Every View, Plus Fixes
+👀 What's New? Agency Dashboard views now share one filter bar - sub-accounts, products, and date range look and work the same everywhere Searchable sub-account and product pickers replace the old side drawers One date picker with presets (Last 7 to Last 180 days) plus custom...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/agency-dashboard-consistent-filters-on-every-view-plus-fixes
+2026-12-01.
 
 ### 🏢 HighLevel Industries: Sub-Accounts Built for Restaurants and Field Services [Founder's Plan Exclusive]
 Sub-accounts now come industry-ready! 🚀 Pick Restaurant or Field services when you create a sub-account, and your client gets a workspace built for how their business actually runs. Already have the sub-account? Give it an industry in a few clicks. No beta sign-up needed. ✨...
@@ -73,13 +85,13 @@ Link: https://ideas.gohighlevel.com/changelog/conditional-colors-for-smart-lists
 2026-11-30.
 
 ### Dynamic columns for smart lists
-Overview: Smart lists now support dynamic columns: columns that work out their value from a contact's existing data. Show days since last activity, a lead health status, a full location in one line or any other answer you need, without editing a single contact record. Describe...
+**Overview:** Smart lists now support dynamic columns: columns that work out their value from a contact's existing data. Show days since last activity, a lead health status, a full location in one line or any other answer you need, without editing a single contact record....
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/dynamic-columns-for-smart-lists-1
 2026-11-30.
 
 ### Kanban board view for smart lists
-Overview: Smart lists now come with a Kanban board view alongside the list view. Switch any smart list to a board, stack contacts into columns by a field like contact type, and see your whole pipeline of contacts at a glance. You decide what each card shows and how it looks...
+**Overview: ** Smart lists now come with a Kanban board view alongside the list view. Switch any smart list to a board, stack contacts into columns by a field like contact type, and see your whole pipeline of contacts at a glance. You decide what each card shows and how it...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/kanban-board-view-for-smart-lists
 2026-11-30.
