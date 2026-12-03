@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-02
+# HighLevel digest, 2026-12-03
 
-Fetched: 2026-12-02T09:22:23Z
+Fetched: 2026-12-03T13:47:59Z
 
-Covers entries dated 2026-11-30 through 2026-12-01. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-01 through 2026-12-03. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,30 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Loyalty & Referral is now available in Labs for Founder's Plan agencies
+▶️ Watch the Loyalty & Referral walkthrough videos 🧭 Overview Turn one-time buyers into repeat customers, and happy customers into your best marketers. Loyalty & Referral is now available in Labs for Founder's Plan agencies . Run reward and referral programs for your customers...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/loyalty-referral-is-now-available-in-labs-for-founders-plan-agencies
+2026-12-03.
+
+### 💬 Your First Rich RCS Message, Made Easier!
+📥 Overview Getting started with a new messaging channel should be exciting, not complicated. Whether you're looking to showcase your products with rich cards, engage customers with interactive buttons, or create more personalized conversations, sending your first RCS message...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/your-first-rich-rcs-message-made-easier
+2026-12-03.
+
+### Deleting a task now deletes its subtasks, and restoring brings them back
+Overview: Deleting a parent task used to leave its subtasks live. On mobile they still showed up in search; on web they were hidden but still existed. Now deleting a task deletes its whole subtask tree, and restoring it brings back exactly what was deleted with it. The Problem...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/deleting-a-task-now-deletes-its-subtasks-and-restoring-brings-them-back
+2026-12-02.
+
+### Good news: Email Domain Warm-Up stays free until December 31, 2026 🎉
+We have some good news! We are extending free Email Domain Warm-Up until December 31, 2026 . You now have almost a full extra month to warm up your dedicated sending domains at no cost. What this means for you Now live for everyone: Email Domain Warm-Up is now available to all...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/good-news-email-domain-warm-up-stays-free-until-december-31-2026
+2026-12-02.
 
 ### ⚡ Introducing Custom Value Updated Trigger in Managed Agents!
 Your Managed Agents can now automatically take action whenever a Custom Value changes! 🚀 With the new Custom Value Updated Trigger, agents can monitor changes to business settings like pricing, promotional offers, and office hours - and respond automatically without manual...
@@ -59,30 +83,6 @@ Link: https://ideas.gohighlevel.com/changelog/secure-conversation-attachments-no
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/agency-dashboard-consistent-filters-on-every-view-plus-fixes
 2026-12-01.
-
-### 🏢 HighLevel Industries: Sub-Accounts Built for Restaurants and Field Services [Founder's Plan Exclusive]
-Sub-accounts now come industry-ready! 🚀 Pick Restaurant or Field services when you create a sub-account, and your client gets a workspace built for how their business actually runs. Already have the sub-account? Give it an industry in a few clicks. No beta sign-up needed. ✨...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/highlevel-industries-sub-accounts-built-for-restaurants-and-field-services-found
-2026-11-30.
-
-### 🍽️ HighLevel for Restaurants Is Now Live! [Founder's Plan Exclusive]
-HighLevel for Restaurants is out of private beta! 🚀 Every agency on the Founder's plan can now give restaurant clients a workspace built for how a restaurant runs: menu, online ordering, reservations, table service and more, right next to the HighLevel tools they already use. No...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/highlevel-for-restaurants-is-now-live-founders-plan-exclusive
-2026-11-30.
-
-### Secure Conversation Attachments: Now Live Across More Channels
-Overview In our earlier update, we announced that secure conversation attachments would start with email and extend to other conversation channels in later phases. As of November 30, 2026, that extension is live: outbound attachments on the channels below now use the same...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/secure-conversation-attachments-now-live-across-more-channels
-2026-11-30.
-
-### Support for Meta marketing messages in Conversations: Send Paid Messenger Campaigns to Opted-in Subscribers
-You can now send promotional campaigns to your Facebook Messenger subscribers directly from HighLevel. Meta Marketing Messages are paid, opt-in broadcasts delivered through your connected Meta ad account. Unlike regular Messenger replies, they aren’t limited to the 24-hour...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/support-for-meta-marketing-messages-in-conversations-send-paid-messenger-campaig
-2026-11-30.
 
 ---
 
