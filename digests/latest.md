@@ -1,6 +1,6 @@
 # HighLevel digest, 2026-12-03
 
-Fetched: 2026-12-03T13:47:59Z
+Fetched: 2026-12-03T19:02:55Z
 
 Covers entries dated 2026-12-01 through 2026-12-03. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
@@ -23,6 +23,18 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Affiliate Webhooks (Beta) - Support Article
+## 🚀 Affiliate Webhooks - Now in Beta! We're excited to introduce Affiliate Webhooks , empowering affiliates to proactively support their referred customers, improve retention, and protect their recurring commissions. Affiliates can now receive real-time notifications when their...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article
+2026-12-03.
+
+### Meeting Room: Default notifications & settings
+Auto-record every call, set default co-hosts, and control who gets in, all from one place. Meeting Room Settings lets you configure your meetings once so you spend less time on setup and more time with your participants. What's new? Automatic recording and transcription: Start...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings
+2026-12-03.
 
 ### Loyalty & Referral is now available in Labs for Founder's Plan agencies
 ▶️ Watch the Loyalty & Referral walkthrough videos 🧭 Overview Turn one-time buyers into repeat customers, and happy customers into your best marketers. Loyalty & Referral is now available in Labs for Founder's Plan agencies . Run reward and referral programs for your customers...
@@ -70,18 +82,6 @@ Link: https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers
 Field Services is now available to all agencies on the $497 Founder’s Plan! No beta forms required. Agencies can directly enable Field Services for their sub-accounts and start managing their service operations within HighLevel. Built for HVAC, plumbing, electrical, cleaning...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/field-services-now-live-on-the-founders-plan
-2026-12-01.
-
-### Secure Conversation Attachments: Now Live Across More Channels
-In our earlier update, we announced that secure conversation attachments would start with email and extend to other conversation channels in later phases. As of November 30, 2026, that extension is live: outbound attachments on the channels below now use the same secure...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/secure-conversation-attachments-now-live-across-more-channels-1
-2026-12-01.
-
-### Agency Dashboard - Consistent Filters on Every View, Plus Fixes
-👀 What's New? Agency Dashboard views now share one filter bar - sub-accounts, products, and date range look and work the same everywhere Searchable sub-account and product pickers replace the old side drawers One date picker with presets (Last 7 to Last 180 days) plus custom...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/agency-dashboard-consistent-filters-on-every-view-plus-fixes
 2026-12-01.
 
 ---
