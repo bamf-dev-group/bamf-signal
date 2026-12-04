@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-03
+# HighLevel digest, 2026-12-04
 
-Fetched: 2026-12-03T19:02:55Z
+Fetched: 2026-12-04T19:52:44Z
 
-Covers entries dated 2026-12-01 through 2026-12-03. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-03 through 2026-12-04. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -24,6 +24,54 @@ None. Entries are not tiered automatically.
 
 ## UNTIERED
 
+### Calling improvements: contact names on desk phones, plus fixes
+22nd of October to 30th of November, 2026 Available to everyone · No setup needed Desk phones now show who is calling. We also fixed problems with the dialer, voicemail, contacts, IVR calls, and call workflows. What's new See who is calling on your desk phone: when an incoming...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes
+2026-12-04.
+
+### Keep your numbers out of spam with Best choice (Labs)
+13th of November, 2026 Labs · Web app · Admins turn it on When one number makes too many calls, carriers are more likely to flag it as spam. Flagged numbers get declined before they ring, so fewer people answer. Best choice picks the right number for every outbound call, so no...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs
+2026-12-04.
+
+### Know when your internet or mic is hurting a call
+11th of November, 2026 Available to everyone · Web app · No setup needed When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause. What's new Weak signal alert: a Weak signal bar shows when your internet...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call
+2026-12-04.
+
+### Know when your dialer is ready for calls
+11th of November, 2026 Available to everyone · Web app · No setup needed The phone icon in the top bar now shows if your dialer can take calls. If the dialer drops, it reconnects on its own and tells you when it is back. What's new Before, the phone icon stayed green even when...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/know-when-your-dialer-is-ready-for-calls
+2026-12-04.
+
+### WhatsApp business usernames, now in HighLevel
+Give each of your WhatsApp numbers a business username (an @handle) and manage it right from the number's Profile tab. A contact who hasn't saved your number sees only digits today. Once WhatsApp makes usernames visible, they'll see your @handle in the chat instead, so new leads...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel
+2026-12-04.
+
+### Ask AI now answers your agency dashboard revenue questions
+Your Agency Dashboard is not just charts and tables anymore - now you can also just ask. Ask AI answers questions like "Am I making money?" or "Which clients are least profitable?" with your own dashboard numbers, so you get an answer first and dig into the dashboard when you...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/ask-ai-now-answers-your-agency-dashboard-revenue-questions
+2026-12-04.
+
+### Can’t Find the Phone Number You Need? Submit a Request
+You can now tell us which phone numbers you need directly from the purchase screen when your search returns no results. The new Request a Number panel carries over your search details, so you can share your requirements without starting over. ✨ What’s New Your search details are...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-need-submit-a-request
+2026-12-04.
+
+### AI Studio Apps Security Updates & CVE Patches
+📌 Summary New TanStack projects now start on TanStack Start 1.0 with the latest runtimes. Existing projects get security fixes automatically, with no steps on your side. ❓ Why? • Projects created before October used TanStack packages affected by a known cross-site scripting...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches
+2026-12-04.
+
 ### Affiliate Webhooks (Beta) - Support Article
 ## 🚀 Affiliate Webhooks - Now in Beta! We're excited to introduce Affiliate Webhooks , empowering affiliates to proactively support their referred customers, improve retention, and protect their recurring commissions. Affiliates can now receive real-time notifications when their...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
@@ -35,54 +83,6 @@ Auto-record every call, set default co-hosts, and control who gets in, all from 
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings
 2026-12-03.
-
-### Loyalty & Referral is now available in Labs for Founder's Plan agencies
-▶️ Watch the Loyalty & Referral walkthrough videos 🧭 Overview Turn one-time buyers into repeat customers, and happy customers into your best marketers. Loyalty & Referral is now available in Labs for Founder's Plan agencies . Run reward and referral programs for your customers...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/loyalty-referral-is-now-available-in-labs-for-founders-plan-agencies
-2026-12-03.
-
-### 💬 Your First Rich RCS Message, Made Easier!
-📥 Overview Getting started with a new messaging channel should be exciting, not complicated. Whether you're looking to showcase your products with rich cards, engage customers with interactive buttons, or create more personalized conversations, sending your first RCS message...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/your-first-rich-rcs-message-made-easier
-2026-12-03.
-
-### Deleting a task now deletes its subtasks, and restoring brings them back
-Overview: Deleting a parent task used to leave its subtasks live. On mobile they still showed up in search; on web they were hidden but still existed. Now deleting a task deletes its whole subtask tree, and restoring it brings back exactly what was deleted with it. The Problem...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/deleting-a-task-now-deletes-its-subtasks-and-restoring-brings-them-back
-2026-12-02.
-
-### Good news: Email Domain Warm-Up stays free until December 31, 2026 🎉
-We have some good news! We are extending free Email Domain Warm-Up until December 31, 2026 . You now have almost a full extra month to warm up your dedicated sending domains at no cost. What this means for you Now live for everyone: Email Domain Warm-Up is now available to all...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/good-news-email-domain-warm-up-stays-free-until-december-31-2026
-2026-12-02.
-
-### ⚡ Introducing Custom Value Updated Trigger in Managed Agents!
-Your Managed Agents can now automatically take action whenever a Custom Value changes! 🚀 With the new Custom Value Updated Trigger, agents can monitor changes to business settings like pricing, promotional offers, and office hours - and respond automatically without manual...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/introducing-custom-value-updated-trigger-in-managed-agents
-2026-12-01.
-
-### 📁 Introducing Media Storage Folder Triggers in Managed Agents!
-Your Managed Agents can now automatically take action whenever files are added, updated, or removed from Media Storage! 🚀 With the new Media Storage Folder Trigger , automate file-related tasks directly from your Media Storage folders - no manual intervention or additional...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/introducing-media-storage-folder-triggers-in-managed-agents
-2026-12-01.
-
-### ⚙️ Loyalty & Referral: Workflow Triggers and Actions
-Your loyalty program now works with Workflows. Automate welcome messages, points updates, referral thank-yous and expiry reminders, and reward customers for anything a workflow can see. ✨ What's New 12 workflow triggers (Loyalty section of the trigger list) Enrolment: Loyalty...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers-and-actions
-2026-12-01.
-
-### 🚀 Field Services: Now Live on the Founder's Plan!
-Field Services is now available to all agencies on the $497 Founder’s Plan! No beta forms required. Agencies can directly enable Field Services for their sub-accounts and start managing their service operations within HighLevel. Built for HVAC, plumbing, electrical, cleaning...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/field-services-now-live-on-the-founders-plan
-2026-12-01.
 
 ---
 
