@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-05
+# HighLevel digest, 2026-12-08
 
-Fetched: 2026-12-05T00:08:34Z
+Fetched: 2026-12-08T00:44:50Z
 
-Covers entries dated 2026-12-03 through 2026-12-04. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-04 through 2026-12-07. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,18 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Multi-Part Replies with Human-Like Typos in Conversation AI
+A Conversation AI reply used to land as one long block of text. Now your agent can send a reply as a few short messages, with a natural pause between each one, just like a person texting. Turn on human-like mistakes too, and the agent writes with the occasional typo, correction...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/multi-part-replies-with-human-like-typos-in-conversation-ai
+2026-12-07.
+
+### Campaign Sync in Ad Manager now supports Google Ads
+Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection. ✨What’s New Auto-sync on connect: Google Ads campaigns, Ad Groups and Ads from up to past 30...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads
+2026-12-07.
 
 ### Calling improvements: contact names on desk phones, plus fixes
 22nd of October to 30th of November, 2026 Available to everyone · No setup needed Desk phones now show who is calling. We also fixed problems with the dialer, voicemail, contacts, IVR calls, and call workflows. What's new See who is calling on your desk phone: when an incoming...
@@ -71,18 +83,6 @@ Link: https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-nee
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches
 2026-12-04.
-
-### Affiliate Webhooks (Beta) - Support Article
-## 🚀 Affiliate Webhooks - Now in Beta! We're excited to introduce Affiliate Webhooks , empowering affiliates to proactively support their referred customers, improve retention, and protect their recurring commissions. Affiliates can now receive real-time notifications when their...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/affiliate-webhooks-beta-support-article
-2026-12-03.
-
-### Meeting Room: Default notifications & settings
-Auto-record every call, set default co-hosts, and control who gets in, all from one place. Meeting Room Settings lets you configure your meetings once so you spend less time on setup and more time with your participants. What's new? Automatic recording and transcription: Start...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/meeting-room-default-notifications-settings
-2026-12-03.
 
 ---
 
