@@ -1,6 +1,6 @@
-# HighLevel digest, 2026-12-08
+# HighLevel digest, 2026-12-09
 
-Fetched: 2026-12-08T00:44:50Z
+Fetched: 2026-12-09T02:54:17Z
 
 Covers entries dated 2026-12-04 through 2026-12-07. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
