@@ -1,8 +1,10 @@
-# HighLevel digest, 2026-12-09
+# HighLevel digest, 2026-12-07
 
-Fetched: 2026-12-09T02:54:17Z
+Fetched: 2026-12-10T01:42:40Z
 
 Covers entries dated 2026-12-04 through 2026-12-07. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+
+STALE: the newest changelog entry (2026-12-07) is more than 2 weekdays older than the fetch date (2026-12-10). Treat this digest as out of date.
 
 Coverage gap: none detected.
 
