@@ -1,10 +1,8 @@
-# HighLevel digest, 2026-12-07
+# HighLevel digest, 2026-12-11
 
-Fetched: 2026-12-10T01:42:40Z
+Fetched: 2026-12-11T04:41:31Z
 
-Covers entries dated 2026-12-04 through 2026-12-07. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
-
-STALE: the newest changelog entry (2026-12-07) is more than 2 weekdays older than the fetch date (2026-12-10). Treat this digest as out of date.
+Covers entries dated 2026-12-04 through 2026-12-10. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -25,6 +23,36 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### 🌍 Restaurants Now Speaks Your Platform Language [Founder's Plan Exclusive]
+Run your restaurant in your own language! 🌍 Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel. Your Restaurant Website preview and your live restaurant website switch too. ✨ What's New?...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive
+2026-12-10.
+
+### 🔐 Introducing Staff Permissions for Restaurants [Founder's Plan Exclusive]
+Give every team member the right access, from the host stand to the kitchen! 🔐 Restaurants now has its own place in Roles & permissions. Turn Restaurants on for a team member, then choose what they can view and manage: orders, the menu, reservations and the floor, reports, and...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive
+2026-12-10.
+
+### See Look-Alike Records Before You Add a New Custom Object Record
+Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist. Open the existing record instead of creating a second copy. What’s...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record
+2026-12-10.
+
+### Multiple WhatsApp accounts in one sub-account
+Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account. Connect multiple WhatsApp Business Accounts, mix Coexistence and Cloud API , and see every conversation in one inbox, so no deal is hidden on a rep's phone and no customer is...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account
+2026-12-10.
+
+### Project Management: Smarter access, stronger privacy
+📋 Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added. Based on customer feedback, we've updated the permission model so that private items are now...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy
+2026-12-10.
 
 ### Multi-Part Replies with Human-Like Typos in Conversation AI
 A Conversation AI reply used to land as one long block of text. Now your agent can send a reply as a few short messages, with a natural pause between each one, just like a person texting. Turn on human-like mistakes too, and the agent writes with the occasional typo, correction...
@@ -54,36 +82,6 @@ Link: https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with
 11th of November, 2026 Available to everyone · Web app · No setup needed When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause. What's new Weak signal alert: a Weak signal bar shows when your internet...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call
-2026-12-04.
-
-### Know when your dialer is ready for calls
-11th of November, 2026 Available to everyone · Web app · No setup needed The phone icon in the top bar now shows if your dialer can take calls. If the dialer drops, it reconnects on its own and tells you when it is back. What's new Before, the phone icon stayed green even when...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/know-when-your-dialer-is-ready-for-calls
-2026-12-04.
-
-### WhatsApp business usernames, now in HighLevel
-Give each of your WhatsApp numbers a business username (an @handle) and manage it right from the number's Profile tab. A contact who hasn't saved your number sees only digits today. Once WhatsApp makes usernames visible, they'll see your @handle in the chat instead, so new leads...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/whatsapp-business-usernames-now-in-highlevel
-2026-12-04.
-
-### Ask AI now answers your agency dashboard revenue questions
-Your Agency Dashboard is not just charts and tables anymore - now you can also just ask. Ask AI answers questions like "Am I making money?" or "Which clients are least profitable?" with your own dashboard numbers, so you get an answer first and dig into the dashboard when you...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/ask-ai-now-answers-your-agency-dashboard-revenue-questions
-2026-12-04.
-
-### Can’t Find the Phone Number You Need? Submit a Request
-You can now tell us which phone numbers you need directly from the purchase screen when your search returns no results. The new Request a Number panel carries over your search details, so you can share your requirements without starting over. ✨ What’s New Your search details are...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/cant-find-the-phone-number-you-need-submit-a-request
-2026-12-04.
-
-### AI Studio Apps Security Updates & CVE Patches
-📌 Summary New TanStack projects now start on TanStack Start 1.0 with the latest runtimes. Existing projects get security fixes automatically, with no steps on your side. ❓ Why? • Projects created before October used TanStack packages affected by a known cross-site scripting...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/ai-studio-apps-security-updates-cve-patches
 2026-12-04.
 
 ---
