@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-11
+# HighLevel digest, 2026-12-12
 
-Fetched: 2026-12-11T04:41:31Z
+Fetched: 2026-12-12T04:28:41Z
 
-Covers entries dated 2026-12-04 through 2026-12-10. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-07 through 2026-12-11. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,24 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### A faster, clearer way to pick and send WhatsApp templates
+Choosing a WhatsApp template now works the same way everywhere you send one: Conversations, Bulk WhatsApp and Workflows. You can see each template's status, create a new template without leaving your work, and preview the exact message your customer will get, so campaigns go out...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/a-faster-clearer-way-to-pick-and-send-whatsapp-templates
+2026-12-11.
+
+### Workflow Maps: Sub-account and user access controls with easier labs enablement
+You can now enable Workflow Maps from Workflow settings and manage its rollout in the same place. Turn it on, choose which sub-accounts get access, and decide what each user type can do. Workflow Maps is included in the $497 Founder Plan . The new setup brings Labs enablement...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement
+2026-12-11.
+
+### IVR Trigger: Now route number pool calls to an IVR
+You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers. What’s new? Previously, the Start IVR trigger supported individual phone...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr
+2026-12-11.
 
 ### 🌍 Restaurants Now Speaks Your Platform Language [Founder's Plan Exclusive]
 Run your restaurant in your own language! 🌍 Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel. Your Restaurant Website preview and your live restaurant website switch too. ✨ What's New?...
@@ -65,24 +83,6 @@ Ad Manager now syncs automatically in both directions with Google Ads. Connect y
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads
 2026-12-07.
-
-### Calling improvements: contact names on desk phones, plus fixes
-22nd of October to 30th of November, 2026 Available to everyone · No setup needed Desk phones now show who is calling. We also fixed problems with the dialer, voicemail, contacts, IVR calls, and call workflows. What's new See who is calling on your desk phone: when an incoming...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/calling-improvements-contact-names-on-desk-phones-plus-fixes
-2026-12-04.
-
-### Keep your numbers out of spam with Best choice (Labs)
-13th of November, 2026 Labs · Web app · Admins turn it on When one number makes too many calls, carriers are more likely to flag it as spam. Flagged numbers get declined before they ring, so fewer people answer. Best choice picks the right number for every outbound call, so no...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/keep-your-numbers-out-of-spam-with-best-choice-labs
-2026-12-04.
-
-### Know when your internet or mic is hurting a call
-11th of November, 2026 Available to everyone · Web app · No setup needed When a call sounds bad, it is hard to know why. The dialer now tells you during the call when your internet or your mic is the cause. What's new Weak signal alert: a Weak signal bar shows when your internet...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/know-when-your-internet-or-mic-is-hurting-a-call
-2026-12-04.
 
 ---
 
