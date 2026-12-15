@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-12
+# HighLevel digest, 2026-12-15
 
-Fetched: 2026-12-12T04:28:41Z
+Fetched: 2026-12-15T08:54:19Z
 
-Covers entries dated 2026-12-07 through 2026-12-11. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-11 through 2026-12-15. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -24,65 +24,65 @@ None. Entries are not tiered automatically.
 
 ## UNTIERED
 
+### 🚀 Managed Agents: Smarter Document Understanding with Vector Search!
+Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens! 📄✨ We've enhanced document processing with Vector Search, making it faster, more accurate, and cost-efficient to work with long PDFs, Word...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/managed-agents-smarter-document-understanding-with-vector-search
+2026-12-15.
+
+### 🚀 Managed Agents: Enhanced Testing & Improved Agent Experience!
+Test your Managed Agents with real data and make them live with confidence - all from one place! 🤖 We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable. ✨ What's New? 🧪 Test Agents with Real Events Test agents...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience
+2026-12-15.
+
+### 🚀 Introducing Managed Agents Integration with Ask AI!
+Build, test, publish, and run Managed Agents directly from Ask AI - all through a simple conversation! 🤖 Ask AI can now create and manage your Managed Agents using natural-language instructions, making it easier than ever to turn your ideas into powerful AI agents without...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai
+2026-12-15.
+
+### ✅ Introducing Guest Confirmation for Restaurant Reservations [Founder's Plan Exclusive]
+Know which guests are still coming before service starts! ✅ Restaurants can now ask guests to confirm their reservation. Turn on Guest confirmation in Reservation settings, and reservations show Not confirmed until the guest or your team confirms them. ✨ What's New? Guest...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi
+2026-12-14.
+
+### Company Field for Contacts: Dropdown with search
+You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact. Search your companies in a dropdown, or create one as you type, and it becomes the contact’s primary company. Use the...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/company-field-for-contacts-dropdown-with-search
+2026-12-14.
+
+### Conversations: Now organize Trigger Links with Folders
+You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations. What's new Folders for your links: Create, rename and search folders from the new...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders
+2026-12-14.
+
+### Meeting Room: Auto record, transcribe, & more!
+Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them. What's new Auto record and transcribe: Recording, transcription or both start on...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more
+2026-12-14.
+
+### Meeting Room: Original sound for musicians and drawing controls
+Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens. Original sound for musicians Anyone in a meeting can...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls
+2026-12-14.
+
+### Meeting Room: Hosts can now stop any screen share
+Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones. What's new The shared screen and its audio leave the meeting stage right away. The...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share
+2026-12-14.
+
 ### A faster, clearer way to pick and send WhatsApp templates
 Choosing a WhatsApp template now works the same way everywhere you send one: Conversations, Bulk WhatsApp and Workflows. You can see each template's status, create a new template without leaving your work, and preview the exact message your customer will get, so campaigns go out...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/a-faster-clearer-way-to-pick-and-send-whatsapp-templates
 2026-12-11.
-
-### Workflow Maps: Sub-account and user access controls with easier labs enablement
-You can now enable Workflow Maps from Workflow settings and manage its rollout in the same place. Turn it on, choose which sub-accounts get access, and decide what each user type can do. Workflow Maps is included in the $497 Founder Plan . The new setup brings Labs enablement...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement
-2026-12-11.
-
-### IVR Trigger: Now route number pool calls to an IVR
-You can now connect number pools to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers. What’s new? Previously, the Start IVR trigger supported individual phone...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr
-2026-12-11.
-
-### 🌍 Restaurants Now Speaks Your Platform Language [Founder's Plan Exclusive]
-Run your restaurant in your own language! 🌍 Restaurants now follows your Platform Language. Change the language in Business Profile, and Restaurants switches with the rest of HighLevel. Your Restaurant Website preview and your live restaurant website switch too. ✨ What's New?...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/restaurants-now-speaks-your-platform-language-founders-plan-exclusive
-2026-12-10.
-
-### 🔐 Introducing Staff Permissions for Restaurants [Founder's Plan Exclusive]
-Give every team member the right access, from the host stand to the kitchen! 🔐 Restaurants now has its own place in Roles & permissions. Turn Restaurants on for a team member, then choose what they can view and manage: orders, the menu, reservations and the floor, reports, and...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/introducing-staff-permissions-for-restaurants-founders-plan-exclusive
-2026-12-10.
-
-### See Look-Alike Records Before You Add a New Custom Object Record
-Duplicate detection now works for Custom Objects. When you add a record or edit an existing one, HighLevel checks the primary field as you type, such as Property Name, and shows records that may already exist. Open the existing record instead of creating a second copy. What’s...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/see-look-alike-records-before-you-add-a-new-custom-object-record
-2026-12-10.
-
-### Multiple WhatsApp accounts in one sub-account
-Bring your whole sales team, your support desk and your campaigns onto WhatsApp in a single sub-account. Connect multiple WhatsApp Business Accounts, mix Coexistence and Cloud API , and see every conversation in one inbox, so no deal is hidden on a rep's phone and no customer is...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/multiple-whatsapp-accounts-in-one-sub-account
-2026-12-10.
-
-### Project Management: Smarter access, stronger privacy
-📋 Overview Privacy in Project Management just got stronger. Previously, account admins could access private Spaces, Folders, and Lists even when they hadn't been explicitly added. Based on customer feedback, we've updated the permission model so that private items are now...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/project-management-smarter-access-stronger-privacy
-2026-12-10.
-
-### Multi-Part Replies with Human-Like Typos in Conversation AI
-A Conversation AI reply used to land as one long block of text. Now your agent can send a reply as a few short messages, with a natural pause between each one, just like a person texting. Turn on human-like mistakes too, and the agent writes with the occasional typo, correction...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/multi-part-replies-with-human-like-typos-in-conversation-ai
-2026-12-07.
-
-### Campaign Sync in Ad Manager now supports Google Ads
-Ad Manager now syncs automatically in both directions with Google Ads. Connect your Google Ads account and your campaigns up to past 30 days can sync in HighLevel as per your selection. ✨What’s New Auto-sync on connect: Google Ads campaigns, Ad Groups and Ads from up to past 30...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/campaign-sync-in-ad-manager-now-supports-google-ads
-2026-12-07.
 
 ---
 
