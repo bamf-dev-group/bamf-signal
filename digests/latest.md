@@ -1,12 +1,12 @@
 # HighLevel digest, 2026-12-15
 
-Fetched: 2026-12-15T08:54:19Z
+Fetched: 2026-12-15T13:28:17Z
 
 Covers entries dated 2026-12-11 through 2026-12-15. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
-0 HIGH, 0 MEDIUM, 0 LOW, 10 UNTIERED.
+0 HIGH, 0 MEDIUM, 0 LOW, 13 UNTIERED.
 
 ---
 
@@ -23,6 +23,12 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Migrate a Website from Another Host
+You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you’re ready. Check first. Switch when you’re ready. Nothing goes down in between. 🚀 What’s new 1. Migrate...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/migrate-a-website-from-another-host
+2026-12-15.
 
 ### 🚀 Managed Agents: Smarter Document Understanding with Vector Search!
 Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens! 📄✨ We've enhanced document processing with Vector Search, making it faster, more accurate, and cost-efficient to work with long PDFs, Word...
@@ -82,6 +88,18 @@ Link: https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-an
 Choosing a WhatsApp template now works the same way everywhere you send one: Conversations, Bulk WhatsApp and Workflows. You can see each template's status, create a new template without leaving your work, and preview the exact message your customer will get, so campaigns go out...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/changelog/a-faster-clearer-way-to-pick-and-send-whatsapp-templates
+2026-12-11.
+
+### Workflow Maps: Sub-account and user access controls with easier labs enablement
+You can now enable **Workflow Maps** from **Workflow settings** and manage its rollout in the same place. Turn it on, choose which sub-accounts get access, and decide what each user type can do. Workflow Maps is **included in the $497 Founder Plan**. The new setup brings Labs...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement
+2026-12-11.
+
+### IVR Trigger: Now route number pool calls to an IVR
+You can now connect **number pools** to your IVR workflows. Inbound calls to any number in a selected pool start the same IVR, so you can give callers a consistent phone menu across your call-tracking numbers. **What’s new?** Previously, the **Start IVR trigger** supported...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr
 2026-12-11.
 
 ---
