@@ -1,12 +1,12 @@
-# HighLevel digest, 2026-12-16
+# HighLevel digest, 2026-12-17
 
-Fetched: 2026-12-16T20:24:29Z
+Fetched: 2026-12-17T17:19:16Z
 
-Covers entries dated 2026-12-14 through 2026-12-16. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-16 through 2026-12-17. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
-0 HIGH, 0 MEDIUM, 0 LOW, 18 UNTIERED.
+0 HIGH, 0 MEDIUM, 0 LOW, 10 UNTIERED.
 
 ---
 
@@ -23,6 +23,42 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### WhatsApp message rates update for January 1, 2027
+Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up. Rates for every other market stay exactly as they are today. > 📅 The new rates apply...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027
+2026-12-17.
+
+### Help desk now in Labs
+HighLevel’s own Help desk (ticketing) product, moves from private beta to Labs today. Agencies on the $497 plan can turn it on and run customer support inside HighLevel: emails become tickets, agents reply from one place, and SLAs, AI and workflows keep every ticket moving. No...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs
+2026-12-17.
+
+### Meta Conversion API: Custom Events, Event Source URL & Event ID
+👀 What’s New? We’ve enhanced the Meta Conversion API workflow action to give advertisers more control over the events they send to Meta: Custom Facebook event names Earlier, Facebook Event Name was limited to the standard Meta events in our dropdown (Lead, Purchase, AddToCart...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id
+2026-12-17.
+
+### Geo Permissions: Manage Where Your Business Can Call and Text
+Know exactly which countries your sub-accounts can communicate to, and block the rest ## ✨ What's New? Agencies can now manage the countries enabled for outbound SMS and Voice from one place, and decide how each sub-account follows those rules. Agency-level control: Set the...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text
+2026-12-17.
+
+### ✨ Style Your Website Widgets With AI or Your Own CSS [Founder's Plan Exclusive]
+Restyle your website widgets just by describing the change! ✨ The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. ✨ What's New? Style with AI: Tap a suggestion like "Make the buttons...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive
+2026-12-17.
+
+### 🛍️ Guests Can Now Order and Browse Your Full Menu on Any Website [Founder's Plan Exclusive]
+Your menu and online ordering, right on your own website! 🛍️ The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace. Set them up in Restaurant Website → Setup and sharing →...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl
+2026-12-17.
 
 ### 📝 Guests Can Now Add Order Notes at Checkout [Founder's Plan Exclusive]
 Let guests tell you exactly what they need, right at checkout! 📝 Your restaurant website's checkout now has an Additional notes box. Turn on Ask guests for notes in Restaurant pages → Checkout, and guests can add allergies, cutlery requests or anything else to their order before...
@@ -47,90 +83,6 @@ When replying to an email in Conversations, the Subject field could look editabl
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects
 2026-12-16.
-
-### AI Studio Security Update
-📌 Summary All new and existing AI Studio projects are now protected against CVE-2026-140097 (Vite dev server remote code execution and arbitrary file read). New projects start on patched Vite and Rolldown versions out of the box, and existing projects are upgraded automatically...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/ai-studio-security-update
-2026-12-16.
-
-### 🏷️ Add a "Powered by" Link to Restaurant Websites [Founder's Plan Exclusive]
-Put your agency's name on every restaurant website you build! 🏷️ Agencies can now add a small "Powered by" link to the footer of a restaurant website. Turn on Show "Powered by" in Restaurant pages → Footer, add your brand name and link, and it shows at the bottom of every page....
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/add-a-powered-by-link-to-restaurant-websites-founders-plan-exclusive
-2026-12-16.
-
-### 🚫 Block Whole Calendars, Add a Note, and Use Blocked Slots in Field Services
-🧭 Overview Blocked slots are now more flexible and are also now available in Field Services. In Calendars, you can block an entire calendar, which blocks every team member on it, and add a note to keep extra details with a blocked slot for meetings, services, rentals and field...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services
-2026-12-16.
-
-### Internal Notifications: Now notify Users dynamically
-You can now send internal notifications dynamically using a User custom field or another field or value containing a valid user ID, including values from a webhook or previous workflow step. The workflow uses that value to find the recipient when the action runs. This works with...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/internal-notifications-now-notify-users-dynamically
-2026-12-15.
-
-### Migrate a Website from Another Host
-You can now bring a WordPress website from another host into your WordPress sites yourself. The website stays online while it migrates, and you connect the domain only when you’re ready. Check first. Switch when you’re ready. Nothing goes down in between. 🚀 What’s new 1. Migrate...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/migrate-a-website-from-another-host
-2026-12-15.
-
-### 🚀 Managed Agents: Smarter Document Understanding with Vector Search!
-Managed Agents can now understand entire documents, provide page-level citations, and answer questions with up to 56% fewer tokens! 📄✨ We've enhanced document processing with Vector Search, making it faster, more accurate, and cost-efficient to work with long PDFs, Word...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/managed-agents-smarter-document-understanding-with-vector-search
-2026-12-15.
-
-### 🚀 Managed Agents: Enhanced Testing & Improved Agent Experience!
-**Test your Managed Agents with real data and make them live with confidence - all from one place! 🤖** We've enhanced the Managed Agents experience to make testing, publishing, and managing agents simpler and more reliable. **✨ What's New?** **🧪 Test Agents with Real Events**...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/managed-agents-enhanced-testing-improved-agent-experience
-2026-12-15.
-
-### 🚀 Introducing Managed Agents Integration with Ask AI!
-**Build, test, publish, and run Managed Agents directly from Ask AI - all through a simple conversation! 🤖** Ask AI can now create and manage your Managed Agents using natural-language instructions, making it easier than ever to turn your ideas into powerful AI agents without...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/introducing-managed-agents-integration-with-ask-ai
-2026-12-15.
-
-### ✅ Introducing Guest Confirmation for Restaurant Reservations [Founder's Plan Exclusive]
-Know which guests are still coming before service starts! ✅ Restaurants can now ask guests to confirm their reservation. Turn on Guest confirmation in Reservation settings, and reservations show Not confirmed until the guest or your team confirms them....
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi
-2026-12-14.
-
-### Company Field for Contacts: Dropdown with search
-You could already link contacts to companies through the Companies associations on a contact. Now there is a faster way: a Company field right on the contact. Search your companies in a dropdown, or create one as you type, and it becomes the contact’s primary company. Use the...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/company-field-for-contacts-dropdown-with-search
-2026-12-14.
-
-### Conversations: Now organize Trigger Links with Folders
-You can now organize Trigger Links into folders by campaign, client or purpose. Group related links, move them in bulk, and browse folders when adding a link to an SMS or email in Conversations. ![Trigger Link folders with link...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/conversations-now-organize-trigger-links-with-folders
-2026-12-14.
-
-### Meeting Room: Auto record, transcribe, & more!
-Tired of hitting record at the start of every call, or changing the same settings for every booking? Meeting Room now has Settings, so you set your defaults once and every meeting follows them. **What's new** 1. **Auto record and transcribe:** Recording, transcription or both...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/meeting-room-auto-record-transcribe-more
-2026-12-14.
-
-### Meeting Room: Original sound for musicians and drawing controls
-Teaching a music lesson, running a vocal coaching call, or presenting to a group that keeps drawing on your slides? Meeting Room now has Original sound for musicians, plus a switch that controls who can draw on shared screens. **Original sound for musicians** Anyone in a meeting...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/meeting-room-original-sound-for-musicians-and-drawing-controls
-2026-12-14.
-
-### Meeting Room: Hosts can now stop any screen share
-Someone shared the wrong tab, or left their screen up after they finished presenting? Hosts and co-hosts can now stop any participant's screen share in Meeting Room, on desktop and on phones. **What's new** 1. The shared screen and its audio leave the meeting stage right away....
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/meeting-room-hosts-can-now-stop-any-screen-share
-2026-12-14.
 
 ---
 
