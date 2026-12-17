@@ -1,6 +1,6 @@
 # HighLevel digest, 2026-12-17
 
-Fetched: 2026-12-17T17:19:16Z
+Fetched: 2026-12-17T21:28:19Z
 
 Covers entries dated 2026-12-16 through 2026-12-17. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
@@ -23,6 +23,18 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### ⌨️ Conversations: Customize Enter Key Behavior For Sending Messages
+Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line. What’s new? Your Enter key preference is now easier to find. It’s right below the message box in Conversations, alongside...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages
+2026-12-17.
+
+### A Simpler Way to Add Tools in the AI Agent Action
+Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use. What's New Tick to add Tick tools straight from the...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action
+2026-12-17.
 
 ### WhatsApp message rates update for January 1, 2027
 Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up. Rates for every other market stay exactly as they are today. > 📅 The new rates apply...
@@ -70,18 +82,6 @@ Link: https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes
 We’re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. ✨ What’s New? Automatic Video Stitching: Individual question-and-answer recordings are automatically combined into a single, cohesive video, maintaining...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching
-2026-12-16.
-
-### Reputation - Public API for Reviews and Review Sources (v3) ✨
-Overview: We’re excited to introduce Public APIs for Reputation Management, enabling agencies and developers to access reviews and connected review sources directly through Marketplace apps and Private Integrations. 📌 What’s New? Three new read-only API endpoints are now live...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/reputation-public-api-for-reviews-and-review-sources-v3
-2026-12-16.
-
-### Improved: Clearer guidance for email reply subjects
-When replying to an email in Conversations, the Subject field could look editable even though it was already read-only. It now clearly shows that the subject is locked, so you know why it cannot be changed. What’s fixed Reply subjects appear greyed out with a lock icon, without...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/improved-clearer-guidance-for-email-reply-subjects
 2026-12-16.
 
 ---
