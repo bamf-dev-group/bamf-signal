@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-17
+# HighLevel digest, 2026-12-18
 
-Fetched: 2026-12-17T21:28:19Z
+Fetched: 2026-12-18T16:54:29Z
 
-Covers entries dated 2026-12-16 through 2026-12-17. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-17 through 2026-12-18. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,18 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Conversations: Bulk emails sent via SMTP no longer mark conversations as read
+When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team. Say a customer asks, “Can I move my appointment to Friday?” Before you reply, your newsletter goes out. Previously...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read
+2026-12-18.
+
+### Workflows API & MCP Now in Labs - Turn It On and Let AI Build Your Workflows
+You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings → Labs, with no request form and no wait. ✅ What's New Turn it on in Labs - "Workflows API & MCP" on the sub-account's Labs page turns on...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows
+2026-12-18.
 
 ### ⌨️ Conversations: Customize Enter Key Behavior For Sending Messages
 Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line. What’s new? Your Enter key preference is now easier to find. It’s right below the message box in Conversations, alongside...
@@ -71,18 +83,6 @@ Your menu and online ordering, right on your own website! 🛍️ The Order onli
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl
 2026-12-17.
-
-### 📝 Guests Can Now Add Order Notes at Checkout [Founder's Plan Exclusive]
-Let guests tell you exactly what they need, right at checkout! 📝 Your restaurant website's checkout now has an Additional notes box. Turn on Ask guests for notes in Restaurant pages → Checkout, and guests can add allergies, cutlery requests or anything else to their order before...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/guests-can-now-add-order-notes-at-checkout-founders-plan-exclusive
-2026-12-16.
-
-### Video Testimonials Auto Stitching ✨
-We’re making video testimonials easier to consume and repurpose with automatic video stitching and downloadable transcripts. ✨ What’s New? Automatic Video Stitching: Individual question-and-answer recordings are automatically combined into a single, cohesive video, maintaining...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/video-testimonials-auto-stitching
-2026-12-16.
 
 ---
 
