@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-18
+# HighLevel digest, 2026-12-21
 
-Fetched: 2026-12-18T16:54:29Z
+Fetched: 2026-12-21T20:24:53Z
 
-Covers entries dated 2026-12-17 through 2026-12-18. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-17 through 2026-12-21. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,30 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### ✨ Introducing Course AI ( Labs )
+Course AI - From Idea to Course in Minutes! Creating a course has never been easier! With Course AI , you can turn your expertise, ideas, and existing content into a structured, professional course in minutes instead of days. Simply describe what you want to teach, bring in your...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/introducing-course-ai-labs
+2026-12-21.
+
+### 🎬 Instagram Trial Reels now in Social Planner
+Experiment with Reels, reach new audiences, and discover what works before sharing content with your followers. 🚀 You can now publish Instagram Trial Reels directly from Social Planner . Trial Reels are initially shown to non-followers, allowing creators and agencies to test new...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/instagram-trial-reels-now-in-social-planner
+2026-12-21.
+
+### 🚀 Introducing Custom Object Record Triggers in Managed Agents!
+Managed Agents can now automatically take action whenever a Custom Object record is created or updated! 🤖 With the new Custom Object Record Trigger, agents can monitor changes to your business-specific records, such as Properties, Vehicles, Pets, Policies, and more - without...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/introducing-custom-object-record-triggers-in-managed-agents
+2026-12-21.
+
+### Introducing New Templates
+We are thrilled to announce our new web templates, designed to elevate your marketing efforts. Whether building a website, creating a sales funnel, or sending email campaigns, our versatile and user-friendly templates have you covered. Fully customizable and professional, they...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/introducing-new-templates-118
+2026-12-19.
 
 ### Conversations: Bulk emails sent via SMTP no longer mark conversations as read
 When you send an email through Bulk Actions or an email campaign using SMTP, it still appears in the conversation. It no longer counts as a reply from your team. Say a customer asks, “Can I move my appointment to Friday?” Before you reply, your newsletter goes out. Previously...
@@ -58,30 +82,6 @@ Link: https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-
 HighLevel’s own Help desk (ticketing) product, moves from private beta to Labs today. Agencies on the $497 plan can turn it on and run customer support inside HighLevel: emails become tickets, agents reply from one place, and SLAs, AI and workflows keep every ticket moving. No...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs
-2026-12-17.
-
-### Meta Conversion API: Custom Events, Event Source URL & Event ID
-👀 What’s New? We’ve enhanced the Meta Conversion API workflow action to give advertisers more control over the events they send to Meta: Custom Facebook event names Earlier, Facebook Event Name was limited to the standard Meta events in our dropdown (Lead, Purchase, AddToCart...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id
-2026-12-17.
-
-### Geo Permissions: Manage Where Your Business Can Call and Text
-Know exactly which countries your sub-accounts can communicate to, and block the rest ## ✨ What's New? Agencies can now manage the countries enabled for outbound SMS and Voice from one place, and decide how each sub-account follows those rules. Agency-level control: Set the...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text
-2026-12-17.
-
-### ✨ Style Your Website Widgets With AI or Your Own CSS [Founder's Plan Exclusive]
-Restyle your website widgets just by describing the change! ✨ The website widget builder now has Custom CSS under Look. Tell Style with AI what you want and it writes the CSS for you, or edit the CSS yourself. ✨ What's New? Style with AI: Tap a suggestion like "Make the buttons...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/style-your-website-widgets-with-ai-or-your-own-css-founders-plan-exclusive
-2026-12-17.
-
-### 🛍️ Guests Can Now Order and Browse Your Full Menu on Any Website [Founder's Plan Exclusive]
-Your menu and online ordering, right on your own website! 🛍️ The Order online and Menu website widgets now show your full menu and online ordering inside the website you already have, like WordPress, Wix or Squarespace. Set them up in Restaurant Website → Setup and sharing →...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/guests-can-now-order-and-browse-your-full-menu-on-any-website-founders-plan-excl
 2026-12-17.
 
 ---
