@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-21
+# HighLevel digest, 2026-12-22
 
-Fetched: 2026-12-21T20:24:53Z
+Fetched: 2026-12-22T18:13:21Z
 
-Covers entries dated 2026-12-17 through 2026-12-21. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-18 through 2026-12-22. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,36 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### 🚀 Field Services - Snapshot Support
+Setting up Field Services for multiple clients just got easier! We've introduced Snapshot support for Field Services, allowing agencies to save and replicate their Field Services configurations across sub-accounts without having to rebuild everything from scratch. ✨ What's New?...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/field-services-snapshot-support
+2026-12-22.
+
+### 🌙 Set Restaurant Hours That Run Past Midnight [Founder's Plan Exclusive]
+Open until 2 AM? Now your restaurant hours can say so! 🌙 Location hours can now run past midnight. Choose a closing time like 2:00 AM, or close right at midnight, and your restaurant website shows the right hours. You'll find it in Restaurant Settings, under Restaurant details....
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/set-restaurant-hours-that-run-past-midnight-founders-plan-exclusive
+2026-12-22.
+
+### Exclude automated sends from the Conversations list: Keep active conversations at the top
+You can now stop workflow, campaign, and bulk action sends from reshuffling your Conversations inbox. Turn on a new setting, and a newsletter or campaign sent to thousands of contacts no longer pushes the conversations your team is working down the list. Each conversation keeps...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/exclude-automated-sends-from-the-conversations-list-keep-active-conversations-at
+2026-12-22.
+
+### Your AI Agent Can Now Start Conversations on WhatsApp
+Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too. When something happens, like a new lead filling out a form, the agent sends that person a WhatsApp message. When they reply, the agent takes it from...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/your-ai-agent-can-now-start-conversations-on-whatsapp
+2026-12-22.
+
+### 7 New Ways for Your AI Agent to Reach Out, Plus Send Delays
+Your Conversation AI agent can now reach out first at seven new moments, like when someone cancels an appointment, misses one, or fills out a survey. You can also have the agent wait a little before sending its first message, so it feels more natural. You set all of this up...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays
+2026-12-22.
 
 ### ✨ Introducing Course AI ( Labs )
 Course AI - From Idea to Course in Minutes! Creating a course has never been easier! With Course AI , you can turn your expertise, ideas, and existing content into a structured, professional course in minutes instead of days. Simply describe what you want to teach, bring in your...
@@ -53,36 +83,6 @@ When you send an email through Bulk Actions or an email campaign using SMTP, it 
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/conversations-bulk-emails-sent-via-smtp-no-longer-mark-conversations-as-read
 2026-12-18.
-
-### Workflows API & MCP Now in Labs - Turn It On and Let AI Build Your Workflows
-You can now turn on the Workflows API and workflows in the LeadConnector MCP server yourself. Both are in Labs: switch them on in Settings → Labs, with no request form and no wait. ✅ What's New Turn it on in Labs - "Workflows API & MCP" on the sub-account's Labs page turns on...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows
-2026-12-18.
-
-### ⌨️ Conversations: Customize Enter Key Behavior For Sending Messages
-Ever pressed Enter to start a new line and sent your reply before you were done? You can now decide whether Enter sends your message or starts a new line. What’s new? Your Enter key preference is now easier to find. It’s right below the message box in Conversations, alongside...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/conversations-customize-enter-key-behavior-for-sending-messages
-2026-12-17.
-
-### A Simpler Way to Add Tools in the AI Agent Action
-Adding tools to the AI Agent Action in workflows just got a lot simpler. Tick the tools you want, let the AI decide the values, and add them all with one click. Fewer clicks, fewer forms, and every tool you add is ready to use. What's New Tick to add Tick tools straight from the...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action
-2026-12-17.
-
-### WhatsApp message rates update for January 1, 2027
-Meta is updating its WhatsApp rate card on January 1, 2027 . Only three markets change: messages to India and Indonesia get cheaper, and utility and service messages to Colombia go up. Rates for every other market stay exactly as they are today. > 📅 The new rates apply...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/whatsapp-message-rates-update-for-january-1-2027
-2026-12-17.
-
-### Help desk now in Labs
-HighLevel’s own Help desk (ticketing) product, moves from private beta to Labs today. Agencies on the $497 plan can turn it on and run customer support inside HighLevel: emails become tickets, agents reply from one place, and SLAs, AI and workflows keep every ticket moving. No...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs
-2026-12-17.
 
 ---
 
