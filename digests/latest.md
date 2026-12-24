@@ -1,12 +1,12 @@
-# HighLevel digest, 2026-12-23
+# HighLevel digest, 2026-12-24
 
-Fetched: 2026-12-23T18:09:34Z
+Fetched: 2026-12-24T17:54:34Z
 
-Covers entries dated 2026-12-22 through 2026-12-23. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-23 through 2026-12-23. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
-0 HIGH, 0 MEDIUM, 0 LOW, 18 UNTIERED.
+0 HIGH, 0 MEDIUM, 0 LOW, 10 UNTIERED.
 
 ---
 
@@ -83,54 +83,6 @@ Registering for an event is now smoother, with meeting links in calendar entries
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout
 2026-12-23.
-
-### Unpublish events without deleting them
-Publishing an event used to be a one-way step. Once it was live, the only way back to Draft was to delete it. Now you can take a live event offline, make changes and publish it again. Your tickets, schedule, speakers and settings all stay as they are. ![Unpublish from the Events...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/unpublish-events-without-deleting-them
-2026-12-23.
-
-### Rich event link previews and faster check-in for large events
-Event links shared from a custom domain used to show a plain "Event Details" card with no image, name or date. On large events, the Registrations and Check-in screens also loaded slowly. Both are fixed. **Rich link previews.** Event links now show the cover image, event name...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/rich-event-link-previews-and-faster-check-in-for-large-events
-2026-12-23.
-
-### Agenda by ticket type: VIP sessions for VIP tickets
-Your VIP Pass promises extras, like a speaker dinner. Until now, the agenda showed every session to everyone. Now you can set each session to the tickets it's for, so every attendee sees the agenda their ticket includes. ![Agenda by ticket...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/agenda-by-ticket-type-vip-sessions-for-vip-tickets
-2026-12-23.
-
-### 🚀 Field Services - Snapshot Support
-Setting up Field Services for multiple clients just got easier! We've introduced Snapshot support for Field Services, allowing agencies to save and replicate their Field Services configurations across sub-accounts without having to rebuild everything from scratch. **✨ What's...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/field-services-snapshot-support
-2026-12-22.
-
-### 🌙 Set Restaurant Hours That Run Past Midnight [Founder's Plan Exclusive]
-Open until 2 AM? Now your restaurant hours can say so! 🌙 Location hours can now run past midnight. Choose a closing time like 2:00 AM, or close right at midnight, and your restaurant website shows the right hours. You'll find it in Restaurant Settings, under Restaurant details....
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/set-restaurant-hours-that-run-past-midnight-founders-plan-exclusive
-2026-12-22.
-
-### Exclude automated sends from the Conversations list: Keep active conversations at the top
-You can now stop workflow, campaign, and bulk action sends from reshuffling your Conversations inbox. Turn on a new setting, and a newsletter or campaign sent to thousands of contacts no longer pushes the conversations your team is working down the list. Each conversation keeps...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/exclude-automated-sends-from-the-conversations-list-keep-active-conversations-at
-2026-12-22.
-
-### Your AI Agent Can Now Start Conversations on WhatsApp
-Until now, your Conversation AI agent could only reach out first by text message (SMS). Now it can reach out on WhatsApp too. When something happens, like a new lead filling out a form, the agent sends that person a WhatsApp message. When they reply, the agent takes it from...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/your-ai-agent-can-now-start-conversations-on-whatsapp
-2026-12-22.
-
-### 7 New Ways for Your AI Agent to Reach Out, Plus Send Delays
-Your Conversation AI agent can now reach out first at seven new moments, like when someone cancels an appointment, misses one, or fills out a survey. You can also have the agent wait a little before sending its first message, so it feels more natural. You set all of this up...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/changelog/7-new-ways-for-your-ai-agent-to-reach-out-plus-send-delays
-2026-12-22.
 
 ---
 
