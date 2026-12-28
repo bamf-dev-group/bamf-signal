@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-25
+# HighLevel digest, 2026-12-28
 
-Fetched: 2026-12-25T17:55:05Z
+Fetched: 2026-12-28T21:40:22Z
 
-Covers entries dated 2026-12-23 through 2026-12-23. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-23 through 2026-12-28. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,24 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### 📅 Introducing Scheduled Orders for Restaurants [Founder's Plan Exclusive]
+Let your guests order today and eat whenever they like! 📅 Guests can now order ahead for pickup and delivery. They choose a day and time on your restaurant website, your team accepts the order, and it moves to active orders just before it's time to cook. Turn on 'Take scheduled...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/introducing-scheduled-orders-for-restaurants-founders-plan-exclusive
+2026-12-28.
+
+### 🚀 Managed Agents: Computer Now Supports Trigger-Based Automation!
+Managed Agents can now use Computer during trigger-based executions, enabling powerful website automation without manual intervention! 🤖💻 With this enhancement, events like form submissions, tag updates, or webhooks can automatically trigger agents to browse websites, fill...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/managed-agents-computer-now-supports-trigger-based-automation
+2026-12-28.
+
+### Introducing New Template
+We are thrilled to announce our new web templates, designed to elevate your marketing efforts. Whether building a website, creating a sales funnel, or sending email campaigns, our versatile and user-friendly templates have you covered. Fully customizable and professional, they...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/introducing-new-template-1
+2026-12-27.
 
 ### Introducing Real-Time Typing Indicators in Conversations
 Ever had two teammates answer the same customer at the same time? You can now see when someone else is typing a reply in your shared inbox. What’s new? Typing indicators appear just above the reply box in Conversations, even if you’ve already started writing. When a teammate...
@@ -64,24 +82,6 @@ Link: https://ideas.gohighlevel.com/announcements/reorder-speakers-by-drag-and-d
 Attendees can now save their event ticket to Apple Wallet or Google Wallet, so it's ready at the door. Add to Wallet after checkout. After buying a ticket or registering for an in-person event, attendees can save it to Apple Wallet on iPhone or Google Wallet on Android, or use...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/add-event-tickets-to-apple-wallet-and-google-wallet
-2026-12-23.
-
-### Automate your event registrations with Workflows
-Your event journey can now run on autopilot. Events now connects with Workflows, so registrations can start automations and automations can register people for events. New trigger: Event Registration. Every registration can start a workflow: send confirmations by email or SMS...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows
-2026-12-23.
-
-### Events now works in 13 languages
-Events now shows in each user's selected language, for organizers and attendees alike. For organizers. Creating and managing events, and every Events setting, are translated. For attendees. Registration, checkout, tickets and the Attendee App are translated. Every part of the...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/events-now-works-in-13-languages
-2026-12-23.
-
-### Meeting links in calendar entries and a smoother event checkout
-Registering for an event is now smoother, with meeting links in calendar entries, a better checkout on iOS Safari and clearer errors. Meeting links in calendar entries. Online sessions marked Visible now put the meeting link at the top of Google, Outlook, Apple and .ics calendar...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/meeting-links-in-calendar-entries-and-a-smoother-event-checkout
 2026-12-23.
 
 ---
