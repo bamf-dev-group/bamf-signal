@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-30
+# HighLevel digest, 2026-12-31
 
-Fetched: 2026-12-30T18:40:49Z
+Fetched: 2026-12-31T18:58:25Z
 
-Covers entries dated 2026-12-29 through 2026-12-30. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-30 through 2026-12-31. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,30 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### 📍 Draw Your Service Areas on a Map
+Overview Your service area can now match exactly where you work ! In Field Services, you can now draw your service area directly on the map , instead of listing ZIP codes one by one or settling for a circle. ✨ What's New? Draw on map: A new coverage type, alongside Radius and...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/draw-your-service-areas-on-a-map
+2026-12-31.
+
+### Public APIs for Field Services are now LIVE!
+Overview You can now build on top of Field Services ! Our new public APIs let developers build with Field Services, and help businesses connect it with the other tools they already use . ✨ What's New? Requests and jobs: Create, update and manage requests and jobs, and convert...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/public-apis-for-field-services-are-now-live
+2026-12-31.
+
+### Field Services Tab in Contacts & Conversations
+Overview Your customer's Field Services history is now right where you talk to them ! We've added a Field Services tab to Contacts and Conversations, so your team can see and manage a customer's work without switching to another screen. ✨ What's New? Everything in one tab: See...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/field-services-tab-in-contacts-conversations
+2026-12-31.
+
+### 🔐 Roles & Permissions for Field Services
+Overview You can now decide what each team member can see and do in Field Services! We've introduced Roles & Permissions for Field Services , so technicians, dispatchers and office staff each get the access their role needs. ✨ What's New? Dedicated Field Services permissions...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/roles-permissions-for-field-services
+2026-12-31.
 
 ### 🌐 Introducing Multilingual Websites for Restaurants [Founder's Plan Exclusive]
 Let every guest read your restaurant website in their own language! 🌐 Restaurant Website has a new Multilingual tab. Add a language, let Auto-translate fill in your pages and your whole menu, and guests switch with one tap on the flag at the top of every page. ✨ What's New? 12...
@@ -59,30 +83,6 @@ Link: https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-f
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience
 2026-12-30.
-
-### Automations: Authentication for the Inbound Webhook Trigger
-What's new? You can now protect the Inbound Webhook trigger with authentication. Pick a method in the trigger, and only requests that carry the right credentials will start your workflow. Three methods are available: Basic Auth API Key Bearer Token Why this matters Until now...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger
-2026-12-30.
-
-### AI search visibility audit is now available to everyone in Prospecting
-Can AI assistants like ChatGPT, Claude, Perplexity and Gemini find and understand your prospect's business? You can now check with the new AI search visibility section in Marketing Audit Reports. It's available to everyone using Prospecting, at both the agency and sub-account...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/ai-search-visibility-audit-is-now-available-to-everyone-in-prospecting
-2026-12-30.
-
-### Trust Center: See your A2P Trust Score and sending limits 📈
-Know your brand's score and the sending capacity that comes with it! ✨ What's New? Approved Standard A2P brands can now see their Trust Score in Trust Center. Your score: Shown out of 100 as High, Medium, or Low. High (75-100): Up to 75 message segments per second. Medium...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/trust-center-see-your-a2p-trust-score-and-sending-limits
-2026-12-29.
-
-### Trust Center: A2P emails that tell you what to do next 📬
-Know what happened to your registration, why, and your next step, right from your inbox! ✨ What’s New? Emails for your A2P brand, A2P campaign and toll-free verification are now clear and actionable: • Full context: See the sub-account, registration, current status and date. •...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/trust-center-a2p-emails-that-tell-you-what-to-do-next
-2026-12-29.
 
 ---
 
