@@ -1,8 +1,8 @@
-# HighLevel digest, 2026-12-31
+# HighLevel digest, 2027-01-01
 
-Fetched: 2026-12-31T18:58:25Z
+Fetched: 2027-01-01T18:59:24Z
 
-Covers entries dated 2026-12-30 through 2026-12-31. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
+Covers entries dated 2026-12-30 through 2027-01-01. Source: HighLevel's official changelog at ideas.gohighlevel.com/changelog.
 
 Coverage gap: none detected.
 
@@ -23,6 +23,12 @@ None. Entries are not tiered automatically.
 None. Entries are not tiered automatically.
 
 ## UNTIERED
+
+### Website health audit is now available to everyone in Prospecting
+Is your prospect's website only slow, or is it also hard to find on Google, missing basic security, and collecting leads without a privacy policy? You can now check all of this in your Marketing Audit Report with Website health . It was in beta until now and is now available to...
+**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
+Link: https://ideas.gohighlevel.com/announcements/website-health-audit-is-now-available-to-everyone-in-prospecting
+2027-01-01.
 
 ### 📍 Draw Your Service Areas on a Map
 Overview Your service area can now match exactly where you work ! In Field Services, you can now draw your service area directly on the map , instead of listing ZIP codes one by one or settling for a circle. ✨ What's New? Draw on map: A new coverage type, alongside Radius and...
@@ -76,12 +82,6 @@ Link: https://ideas.gohighlevel.com/announcements/a-simpler-way-to-get-started-i
 Your customer reviews, conversations and responses - all in one inbox! We’re bringing Google and Facebook reviews together within Conversations, making it easier to engage with customers, respond using AI and manage your online reputation without switching tabs. ✨ What’s New...
 **What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
 Link: https://ideas.gohighlevel.com/announcements/manage-respond-to-google-and-facebook-reviews-within-conversation
-2026-12-30.
-
-### Project Management: Fine-tuning the everyday experience
-📋 Overview This release brings several refinements and fixes that make everyday task management smoother and more predictable. From a more flexible task drawer and consistent subtask ordering to filters that retain their saved settings, these improvements address small but...
-**What to do:** not tiered automatically. Open the link and check whether this changes anything live in your account before acting on it.
-Link: https://ideas.gohighlevel.com/announcements/project-management-fine-tuning-the-everyday-experience
 2026-12-30.
 
 ---
